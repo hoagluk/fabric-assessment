@@ -50,7 +50,7 @@
   </header>
 
   <div class="container">
-    <a class="back" href="landing-page.html">← Back to assessment overview</a>
+    <a class="back" href="index.html">← Back to assessment overview</a>
 
     <h2>A few questions to size the estate and the pain</h2>
     <p style="margin-bottom: 1.5rem;">Answer what you know. You can print this page or submit it by email. Either way, the next step is a short review call.</p>
@@ -114,7 +114,7 @@
 
       <div class="actions">
         <button type="submit" class="cta">Email this checklist</button>
-        <a class="cta" href="tel:+12139866946" style="margin-left: 0.75rem;">Call instead</a>
+        <a class="cta" href="tel:+14148104133" style="margin-left: 0.75rem;">Call instead</a>
         <button type="button" class="cta" onclick="window.print()" style="margin-left: 0.75rem; background: #616161;">Print / save as PDF</button>
       </div>
     </form>
@@ -124,15 +124,13 @@
 
   <footer>
     <p><a href="https://nexuscgi.com">Nexus Consulting Group, Inc.</a> · Data integration and process automation</p>
-    <p>1314 South 1st Street, Unit 206 · Milwaukee, WI 53204 · <a href="tel:+12139866946">+1 213-986-6946</a> · <a href="mailto:info@nexuscgi.com">info@nexuscgi.com</a></p>
+    <p>1314 South 1st Street, Unit 206 · Milwaukee, WI 53204 · <a href="tel:+14148104133">(414) 810-4133</a> · <a href="mailto:info@nexuscgi.com">info@nexuscgi.com</a></p>
   </footer>
   <script>
     document.getElementById('checklist').addEventListener('submit', function(e) {
       var honeypot = document.getElementById('website').value;
-      var challenge = document.getElementById('challenge').value.trim();
-      if (honeypot !== '' || challenge !== '7') {
+      if (honeypot !== '') {
         e.preventDefault();
-        alert('Please answer the quick check correctly (and leave the hidden field blank).');
         return false;
       }
     });
